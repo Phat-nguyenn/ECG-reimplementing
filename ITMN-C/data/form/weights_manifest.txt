@@ -1,0 +1,112 @@
+encoder.conv.W                                          shape=(64, 12)           offset=       0 count=768
+encoder.conv.b                                          shape=(64,)              offset=     768 count=64
+encoder.bn.scale                                        shape=(64,)              offset=     832 count=64
+encoder.bn.shift                                        shape=(64,)              offset=     896 count=64
+layers.0.proj.W                                         shape=(64, 64)           offset=     960 count=4096
+layers.0.proj.b                                         shape=(64,)              offset=    5056 count=64
+layers.0.proj.bn.scale                                  shape=(64,)              offset=    5120 count=64
+layers.0.proj.bn.shift                                  shape=(64,)              offset=    5184 count=64
+layers.0.inception_block.bottleneck.W                   shape=(16, 64)           offset=    5248 count=1024
+layers.0.inception_block.conv1.W                        shape=(16, 64)           offset=    6272 count=1024
+layers.0.inception_block.conv2.W                        shape=(16, 16, 9)        offset=    7296 count=2304
+layers.0.inception_block.conv3.W                        shape=(16, 16, 19)       offset=    9600 count=4864
+layers.0.inception_block.conv4.W                        shape=(16, 16, 39)       offset=   14464 count=9984
+layers.0.inception_block.bn.scale                       shape=(64,)              offset=   24448 count=64
+layers.0.inception_block.bn.shift                       shape=(64,)              offset=   24512 count=64
+layers.0.mamba_block.rms.w                              shape=(64,)              offset=   24576 count=64
+layers.0.mamba_block.mixer.in_proj.W                    shape=(256, 64)          offset=   24640 count=16384
+layers.0.mamba_block.mixer.conv1d.W                     shape=(128, 4)           offset=   41024 count=512
+layers.0.mamba_block.mixer.conv1d.b                     shape=(128,)             offset=   41536 count=128
+layers.0.mamba_block.mixer.x_proj.W                     shape=(36, 128)          offset=   41664 count=4608
+layers.0.mamba_block.mixer.dt_proj.W                    shape=(128, 4)           offset=   46272 count=512
+layers.0.mamba_block.mixer.dt_proj.b                    shape=(128,)             offset=   46784 count=128
+layers.0.mamba_block.mixer.A                            shape=(128, 16)          offset=   46912 count=2048
+layers.0.mamba_block.mixer.D                            shape=(128,)             offset=   48960 count=128
+layers.0.mamba_block.mixer.out_proj.W                   shape=(64, 128)          offset=   49088 count=8192
+layers.1.proj.W                                         shape=(64, 64)           offset=   57280 count=4096
+layers.1.proj.b                                         shape=(64,)              offset=   61376 count=64
+layers.1.proj.bn.scale                                  shape=(64,)              offset=   61440 count=64
+layers.1.proj.bn.shift                                  shape=(64,)              offset=   61504 count=64
+layers.1.inception_block.bottleneck.W                   shape=(16, 64)           offset=   61568 count=1024
+layers.1.inception_block.conv1.W                        shape=(16, 64)           offset=   62592 count=1024
+layers.1.inception_block.conv2.W                        shape=(16, 16, 9)        offset=   63616 count=2304
+layers.1.inception_block.conv3.W                        shape=(16, 16, 19)       offset=   65920 count=4864
+layers.1.inception_block.conv4.W                        shape=(16, 16, 39)       offset=   70784 count=9984
+layers.1.inception_block.bn.scale                       shape=(64,)              offset=   80768 count=64
+layers.1.inception_block.bn.shift                       shape=(64,)              offset=   80832 count=64
+layers.1.mamba_block.rms.w                              shape=(64,)              offset=   80896 count=64
+layers.1.mamba_block.mixer.in_proj.W                    shape=(256, 64)          offset=   80960 count=16384
+layers.1.mamba_block.mixer.conv1d.W                     shape=(128, 4)           offset=   97344 count=512
+layers.1.mamba_block.mixer.conv1d.b                     shape=(128,)             offset=   97856 count=128
+layers.1.mamba_block.mixer.x_proj.W                     shape=(36, 128)          offset=   97984 count=4608
+layers.1.mamba_block.mixer.dt_proj.W                    shape=(128, 4)           offset=  102592 count=512
+layers.1.mamba_block.mixer.dt_proj.b                    shape=(128,)             offset=  103104 count=128
+layers.1.mamba_block.mixer.A                            shape=(128, 16)          offset=  103232 count=2048
+layers.1.mamba_block.mixer.D                            shape=(128,)             offset=  105280 count=128
+layers.1.mamba_block.mixer.out_proj.W                   shape=(64, 128)          offset=  105408 count=8192
+layers.3.proj.W                                         shape=(64, 64)           offset=  113600 count=4096
+layers.3.proj.b                                         shape=(64,)              offset=  117696 count=64
+layers.3.proj.bn.scale                                  shape=(64,)              offset=  117760 count=64
+layers.3.proj.bn.shift                                  shape=(64,)              offset=  117824 count=64
+layers.3.inception_block.bottleneck.W                   shape=(16, 64)           offset=  117888 count=1024
+layers.3.inception_block.conv1.W                        shape=(16, 64)           offset=  118912 count=1024
+layers.3.inception_block.conv2.W                        shape=(16, 16, 9)        offset=  119936 count=2304
+layers.3.inception_block.conv3.W                        shape=(16, 16, 19)       offset=  122240 count=4864
+layers.3.inception_block.conv4.W                        shape=(16, 16, 39)       offset=  127104 count=9984
+layers.3.inception_block.bn.scale                       shape=(64,)              offset=  137088 count=64
+layers.3.inception_block.bn.shift                       shape=(64,)              offset=  137152 count=64
+layers.3.mamba_block.rms.w                              shape=(64,)              offset=  137216 count=64
+layers.3.mamba_block.mixer.in_proj.W                    shape=(256, 64)          offset=  137280 count=16384
+layers.3.mamba_block.mixer.conv1d.W                     shape=(128, 4)           offset=  153664 count=512
+layers.3.mamba_block.mixer.conv1d.b                     shape=(128,)             offset=  154176 count=128
+layers.3.mamba_block.mixer.x_proj.W                     shape=(36, 128)          offset=  154304 count=4608
+layers.3.mamba_block.mixer.dt_proj.W                    shape=(128, 4)           offset=  158912 count=512
+layers.3.mamba_block.mixer.dt_proj.b                    shape=(128,)             offset=  159424 count=128
+layers.3.mamba_block.mixer.A                            shape=(128, 16)          offset=  159552 count=2048
+layers.3.mamba_block.mixer.D                            shape=(128,)             offset=  161600 count=128
+layers.3.mamba_block.mixer.out_proj.W                   shape=(64, 128)          offset=  161728 count=8192
+layers.4.proj.W                                         shape=(64, 64)           offset=  169920 count=4096
+layers.4.proj.b                                         shape=(64,)              offset=  174016 count=64
+layers.4.proj.bn.scale                                  shape=(64,)              offset=  174080 count=64
+layers.4.proj.bn.shift                                  shape=(64,)              offset=  174144 count=64
+layers.4.inception_block.bottleneck.W                   shape=(16, 64)           offset=  174208 count=1024
+layers.4.inception_block.conv1.W                        shape=(16, 64)           offset=  175232 count=1024
+layers.4.inception_block.conv2.W                        shape=(16, 16, 9)        offset=  176256 count=2304
+layers.4.inception_block.conv3.W                        shape=(16, 16, 19)       offset=  178560 count=4864
+layers.4.inception_block.conv4.W                        shape=(16, 16, 39)       offset=  183424 count=9984
+layers.4.inception_block.bn.scale                       shape=(64,)              offset=  193408 count=64
+layers.4.inception_block.bn.shift                       shape=(64,)              offset=  193472 count=64
+layers.4.mamba_block.rms.w                              shape=(64,)              offset=  193536 count=64
+layers.4.mamba_block.mixer.in_proj.W                    shape=(256, 64)          offset=  193600 count=16384
+layers.4.mamba_block.mixer.conv1d.W                     shape=(128, 4)           offset=  209984 count=512
+layers.4.mamba_block.mixer.conv1d.b                     shape=(128,)             offset=  210496 count=128
+layers.4.mamba_block.mixer.x_proj.W                     shape=(36, 128)          offset=  210624 count=4608
+layers.4.mamba_block.mixer.dt_proj.W                    shape=(128, 4)           offset=  215232 count=512
+layers.4.mamba_block.mixer.dt_proj.b                    shape=(128,)             offset=  215744 count=128
+layers.4.mamba_block.mixer.A                            shape=(128, 16)          offset=  215872 count=2048
+layers.4.mamba_block.mixer.D                            shape=(128,)             offset=  217920 count=128
+layers.4.mamba_block.mixer.out_proj.W                   shape=(64, 128)          offset=  218048 count=8192
+layers.6.proj.W                                         shape=(128, 64)          offset=  226240 count=8192
+layers.6.proj.b                                         shape=(128,)             offset=  234432 count=128
+layers.6.proj.bn.scale                                  shape=(128,)             offset=  234560 count=128
+layers.6.proj.bn.shift                                  shape=(128,)             offset=  234688 count=128
+layers.6.inception_block.bottleneck.W                   shape=(32, 128)          offset=  234816 count=4096
+layers.6.inception_block.conv1.W                        shape=(32, 128)          offset=  238912 count=4096
+layers.6.inception_block.conv2.W                        shape=(32, 32, 9)        offset=  243008 count=9216
+layers.6.inception_block.conv3.W                        shape=(32, 32, 19)       offset=  252224 count=19456
+layers.6.inception_block.conv4.W                        shape=(32, 32, 39)       offset=  271680 count=39936
+layers.6.inception_block.bn.scale                       shape=(128,)             offset=  311616 count=128
+layers.6.inception_block.bn.shift                       shape=(128,)             offset=  311744 count=128
+layers.6.mamba_block.rms.w                              shape=(128,)             offset=  311872 count=128
+layers.6.mamba_block.mixer.in_proj.W                    shape=(512, 128)         offset=  312000 count=65536
+layers.6.mamba_block.mixer.conv1d.W                     shape=(256, 4)           offset=  377536 count=1024
+layers.6.mamba_block.mixer.conv1d.b                     shape=(256,)             offset=  378560 count=256
+layers.6.mamba_block.mixer.x_proj.W                     shape=(40, 256)          offset=  378816 count=10240
+layers.6.mamba_block.mixer.dt_proj.W                    shape=(256, 8)           offset=  389056 count=2048
+layers.6.mamba_block.mixer.dt_proj.b                    shape=(256,)             offset=  391104 count=256
+layers.6.mamba_block.mixer.A                            shape=(256, 16)          offset=  391360 count=4096
+layers.6.mamba_block.mixer.D                            shape=(256,)             offset=  395456 count=256
+layers.6.mamba_block.mixer.out_proj.W                   shape=(128, 256)         offset=  395712 count=32768
+classifier.W                                            shape=(19, 128)          offset=  428480 count=2432
+classifier.b                                            shape=(19,)              offset=  430912 count=19
+TONG: 430931 so float32
