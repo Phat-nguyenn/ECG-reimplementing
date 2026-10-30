@@ -1,0 +1,29 @@
+# Du lieu test da loc (42-105 MB moi file, GitHub chan file > 100 MB).
+# Tao lai bang infer_python.py + export_c.py (xem README).
+data/*/test_x.bin
+data_own/*/test_x.bin
+
+# Cau hinh editor
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# File sinh ra khi bien dich LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+
+# He dieu hanh
+.DS_Store
+Thumbs.db
+
+# Tuy chon: bo comment neu KHONG muon day len GitHub
+# itmn.exe
+# bao_cao/
+# giai_thich_du_an.*
+# dan_y_bao_cao.pdf
